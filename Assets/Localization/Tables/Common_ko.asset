@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Common_ko
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: ko
+  m_SharedData: {fileID: 11400000, guid: 1ff8f485ad1ea3c49a88786e3db1a557, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2628998483073302658
+  m_TableData:
+  - m_Id: 53165350912
+    m_Localized: "<style=\"Title\">\uC548\uB155</style> \uB0B4 \uC774\uB984\uC740.."
+    m_Metadata:
+      m_Items:
+      - rid: 2628998483073302658
+  - m_Id: 29219642335232
+    m_Localized: "\uB808\uBCA8. {lv} (\uACBD\uD5D8\uCE58.{exp}%)"
+    m_Metadata:
+      m_Items:
+      - rid: 2628998483073302658
+  references:
+    version: 2
+    RefIds:
+    - rid: 2628998483073302658
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 53165350912
+        - id: 29219642335232
